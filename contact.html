@@ -1,0 +1,616 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact — Favour Chilotam</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary"
+  >
+    <!-- Top Navigation Bar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-on-surface/10"
+    >
+      <div
+        class="flex justify-between items-center px-margin-desktop py-unit-sm w-full max-w-container-max mx-auto"
+      >
+        <a
+          class="font-display-lg text-headline-md tracking-tight text-on-background cursor-pointer active:scale-95 transition-all"
+          href="index.html"
+          >Favour Chilotam</a
+        >
+        <div class="hidden md:flex items-center space-x-unit-lg">
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors duration-300"
+            href="work.html"
+            >Work</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors duration-300"
+            href="services.html"
+            >Services</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary transition-colors duration-300"
+            href="about.html"
+            >About</a
+          >
+          <a
+            class="font-label-md text-label-md text-primary dark:text-primary-fixed border-b-2 border-primary pb-1"
+            href="contact.html"
+            >Contact</a
+          >
+          <button
+            class="bg-primary text-on-primary px-unit-md py-unit-sm font-label-md text-label-md rounded-lg cursor-pointer transition-all active:scale-95 hover:bg-primary-container"
+          >
+            Let's Work Together
+          </button>
+        </div>
+        <!-- Mobile Menu Trigger -->
+        <button id="nav-toggle" class="md:hidden text-on-surface">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden flex-col px-margin-mobile py-unit-md gap-2 bg-surface border-b border-on-surface/10"
+      >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-2"
+          href="work.html"
+          >Work</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-2"
+          href="services.html"
+          >Services</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-2"
+          href="about.html"
+          >About</a
+        >
+        <a
+          class="font-label-md text-label-md text-primary hover:text-primary transition-colors py-2"
+          href="contact.html"
+          >Contact</a
+        >
+        <a
+          class="mt-2 bg-primary text-on-primary text-center px-6 py-2 rounded-DEFAULT font-label-md hover:bg-primary-container transition-all"
+          href="contact.html"
+          >Let's Work Together</a
+        >
+      </div>
+    </nav>
+    <!-- Main Content: Split Screen Contact -->
+    <!-- class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-on-surface/10" -->
+    <main
+      class="flex justify-between items-center py-unit-sm w-full max-w-container-max mx-auto"
+    >
+      <!-- Left Section: Professional Contact Form -->
+      <section
+        class="w-full md:w-1/2 px-margin-mobile md:px-margin-desktop py-unit-xl md:py-unit-2xl bg-surface"
+      >
+        <div class="max-w-xl mx-auto md:ml-0">
+          <h2
+            class="font-display-lg text-headline-lg-mobile md:text-headline-lg mb-unit-lg text-on-background"
+          >
+            Let's Connect
+          </h2>
+
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant mb-unit-xl max-w-lg"
+          >
+            I'm open to professional opportunities, creative collaborations, and
+            conversations with teams looking for a thoughtful and dedicated
+            designer. If you'd like to discuss a role or explore how we could
+            work together, I'd love to hear from you.
+          </p>
+
+          <!-- FORM -->
+          <form
+            id="my-form"
+            class="space-y-unit-lg"
+            action="https://formspree.io/f/mqernnvl"
+            method="POST"
+          >
+            <!-- Name & Email -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+              <!-- Name -->
+              <div class="flex flex-col space-y-unit-xs">
+                <label
+                  for="name"
+                  class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant"
+                >
+                  Full Name
+                </label>
+
+                <input
+                  id="name"
+                  name="name"
+                  class="bg-transparent border-0 border-b border-on-surface/20 py-unit-sm font-body-md text-on-background form-input-focus transition-all placeholder:text-on-surface-variant/40"
+                  placeholder="Your Name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="flex flex-col space-y-unit-xs">
+                <label
+                  for="email"
+                  class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant"
+                >
+                  Email
+                </label>
+
+                <input
+                  id="email"
+                  name="email"
+                  class="bg-transparent border-0 border-b border-on-surface/20 py-unit-sm font-body-md text-on-background form-input-focus transition-all placeholder:text-on-surface-variant/40"
+                  placeholder="hello@example.com"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Organization / Company -->
+            <div class="flex flex-col space-y-unit-xs">
+              <label
+                for="company"
+                class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant"
+              >
+                Company / Organization
+              </label>
+
+              <input
+                id="company"
+                name="company"
+                class="bg-transparent border-0 border-b border-on-surface/20 py-unit-sm font-body-md text-on-background form-input-focus transition-all placeholder:text-on-surface-variant/40"
+                placeholder="Your Company or Organization"
+                type="text"
+                autocomplete="organization"
+              />
+            </div>
+
+            <!-- Reason for Contact -->
+            <div class="flex flex-col space-y-unit-xs">
+              <label
+                for="reason"
+                class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant"
+              >
+                Reason for Contact
+              </label>
+
+              <select
+                id="reason"
+                name="reason"
+                class="bg-transparent border-0 border-b border-on-surface/20 py-unit-sm font-body-md text-on-background form-input-focus transition-all appearance-none cursor-pointer"
+                required
+              >
+                <option value="" disabled selected>Select an option</option>
+                <option value="job-opportunity">Job Opportunity</option>
+                <option value="design-role">Design Role / Position</option>
+                <option value="creative-collaboration">
+                  Creative Collaboration
+                </option>
+                <option value="professional-networking">
+                  Professional Networking
+                </option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <!-- Message -->
+            <div class="flex flex-col space-y-unit-xs">
+              <label
+                for="message"
+                class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant"
+              >
+                Message
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                class="bg-transparent border-0 border-b border-on-surface/20 py-unit-sm font-body-md text-on-background form-input-focus transition-all resize-none placeholder:text-on-surface-variant/40"
+                placeholder="Tell me about the opportunity, role, or conversation you'd like to discuss..."
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Submit -->
+            <div class="pt-unit-md">
+              <button
+                id="submit-button"
+                class="bg-primary text-on-primary px-unit-xl py-unit-md font-label-md text-label-md uppercase tracking-widest rounded-lg hover:bg-primary-container transition-all active:scale-95 shadow-lg shadow-primary/20"
+                type="submit"
+              >
+                <span id="button-text">Get in Touch</span>
+              </button>
+
+              <!-- Success Message -->
+              <p
+                id="form-success"
+                class="hidden mt-unit-md font-body-md text-primary"
+              >
+                Thanks for reaching out. Your message has been received, and
+                I'll get back to you within 1-2 business days.
+              </p>
+
+              <!-- Error Message -->
+              <p
+                id="form-error"
+                class="hidden mt-unit-md font-body-md text-error"
+              >
+                Something went wrong. Please try again or contact me directly by
+                email.
+              </p>
+            </div>
+          </form>
+
+          <script>
+            const form = document.getElementById("my-form");
+            const submitButton = document.getElementById("submit-button");
+            const buttonText = document.getElementById("button-text");
+            const successMessage = document.getElementById("form-success");
+            const errorMessage = document.getElementById("form-error");
+
+            form.addEventListener("submit", async function (event) {
+              event.preventDefault();
+
+              // Reset messages
+              successMessage.classList.add("hidden");
+              errorMessage.classList.add("hidden");
+
+              // Disable button while submitting
+              submitButton.disabled = true;
+              buttonText.textContent = "Sending...";
+
+              const formData = new FormData(form);
+
+              try {
+                const response = await fetch(form.action, {
+                  method: "POST",
+                  body: formData,
+                  headers: {
+                    Accept: "application/json",
+                  },
+                });
+
+                if (response.ok) {
+                  // Show success message
+                  successMessage.classList.remove("hidden");
+
+                  // Clear the form
+                  form.reset();
+
+                  // Restore button
+                  buttonText.textContent = "Message Sent";
+                } else {
+                  // Show error message
+                  errorMessage.classList.remove("hidden");
+                  buttonText.textContent = "Try Again";
+                }
+              } catch (error) {
+                // Show error message
+                errorMessage.classList.remove("hidden");
+                buttonText.textContent = "Try Again";
+              } finally {
+                // Re-enable button
+                submitButton.disabled = false;
+              }
+            });
+          </script>
+        </div>
+      </section>
+
+      <!-- Right Section: Professional Introduction Panel -->
+      <section
+        class="w-full md:w-1/2 bg-inverse-surface text-on-primary-container px-margin-mobile md:px-margin-desktop py-unit-xl md:py-unit-2xl flex flex-col justify-between relative overflow-hidden"
+      >
+        <!-- Subtle Texture Overlay -->
+        <div
+          class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(circle_at_50%_50%,_rgba(255,255,255,0.1)_0%,_transparent_50%)]"
+        ></div>
+
+        <!-- Main Content -->
+        <div class="relative z-10 max-w-xl">
+          <h1
+            class="font-display-xl text-headline-lg-mobile md:text-display-lg leading-tight mb-unit-xl text-surface-bright"
+          >
+            Let's Build
+            <span class="text-primary-fixed italic font-light">
+              Something Great
+            </span>
+            Together
+          </h1>
+
+          <p
+            class="font-body-lg text-body-lg text-surface-bright/80 leading-relaxed mb-unit-2xl max-w-lg"
+          >
+            I'm always open to connecting with employers, creative teams, and
+            professionals working on meaningful projects. If you're looking for
+            someone who brings creativity, strategic thinking, and attention to
+            detail to their work, I'd love to hear from you.
+          </p>
+
+          <!-- Contact Details -->
+          <div class="space-y-unit-lg">
+            <!-- Location -->
+            <div class="group flex items-start space-x-unit-md">
+              <div class="bg-surface-variant/10 p-unit-sm rounded-full">
+                <span
+                  class="material-symbols-outlined text-primary-fixed"
+                  data-icon="location_on"
+                >
+                  location_on
+                </span>
+              </div>
+
+              <div>
+                <p
+                  class="font-label-md text-label-md uppercase tracking-tighter text-on-primary-fixed-variant opacity-60"
+                >
+                  Location
+                </p>
+
+                <p class="font-body-lg text-body-lg text-surface-bright">
+                  Port Harcourt Rivers State, Nigeria — Available Worldwide
+                </p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="group flex items-start space-x-unit-md">
+              <div class="bg-surface-variant/10 p-unit-sm rounded-full">
+                <span
+                  class="material-symbols-outlined text-primary-fixed"
+                  data-icon="alternate_email"
+                >
+                  alternate_email
+                </span>
+              </div>
+
+              <div>
+                <p
+                  class="font-label-md text-label-md uppercase tracking-tighter text-on-primary-fixed-variant opacity-60"
+                >
+                  Email
+                </p>
+
+                <a
+                  class="font-body-lg text-body-lg text-surface-bright editorial-link"
+                  href="mailto:chilotamfavour816@gmail.com"
+                >
+                  chilotamfavour816@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="group flex items-start space-x-unit-md">
+              <div class="bg-surface-variant/10 p-unit-sm rounded-full">
+                <span
+                  class="material-symbols-outlined text-primary-fixed"
+                  data-icon="call"
+                >
+                  call
+                </span>
+              </div>
+
+              <div>
+                <p
+                  class="font-label-md text-label-md uppercase tracking-tighter text-on-primary-fixed-variant opacity-60"
+                >
+                  Phone
+                </p>
+
+                <a
+                  class="font-body-lg text-body-lg text-surface-bright editorial-link"
+                  href="tel:+2349056690939"
+                >
+                  +234 905 669 0939, +234 913 480 4033
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div
+          class="relative z-10 mt-unit-2xl pt-unit-lg border-t border-surface-bright/10 flex flex-wrap gap-unit-lg"
+        >
+          <!-- Facebook -->
+          <a
+            class="text-surface-bright/70 hover:text-primary-fixed transition-colors flex items-center space-x-unit-sm"
+            href="https://www.facebook.com/@chi.favour.319"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my Facebook profile"
+          >
+            <span
+              class="material-symbols-outlined text-lg"
+              data-icon="facebook"
+            >
+              facebook
+            </span>
+
+            <span class="font-label-md text-label-md uppercase tracking-widest">
+              Facebook
+            </span>
+          </a>
+
+          <!-- X -->
+          <a
+            class="text-surface-bright/70 hover:text-primary-fixed transition-colors flex items-center space-x-unit-sm"
+            href="https://x.com/@chilotam_favour"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my X profile"
+          >
+            <span
+              class="material-symbols-outlined text-lg"
+              data-icon="alternate_email"
+            >
+              alternate_email
+            </span>
+
+            <span class="font-label-md text-label-md uppercase tracking-widest">
+              X
+            </span>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            class="text-surface-bright/70 hover:text-primary-fixed transition-colors flex items-center space-x-unit-sm"
+            href="https://www.linkedin.com/in/chi-favour-296222353"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit my LinkedIn profile"
+          >
+            <span class="material-symbols-outlined text-lg" data-icon="work">
+              work
+            </span>
+
+            <span class="font-label-md text-label-md uppercase tracking-widest">
+              LinkedIn
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <!-- Map/Background Section (Contextual Image) -->
+    <div class="w-full h-[400px] bg-surface relative overflow-hidden">
+      <!-- <div
+        class="bg-cover bg-center w-full h-full opacity-30 grayscale hover:grayscale-0 transition-all duration-1000"
+        data-alt="A sophisticated, high-end 3D abstract visualization of global connectivity networks using fine, glowing crimson lines on a textured cream and deep-dark background. The composition is minimalist and editorial, evoking a sense of prestige and modern brand identity design. Soft ambient light illuminates the scene, highlighting the depth and architectural precision of the digital structures."
+        style="
+          background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuB1lwEA2tpsazm7usJ60blUSvVKTk0pj2UNXxTXQABtpXXyTLWhopq8fXuF54DhOU6JwLFy_qbIJ_N69bU3OhmtuU935daWZihfdJPEpkx59Bj-n3YPI_j7eXOpOkFZ26YoczNOeZagMx7yBDC9TRUL88tqg5zbnjArAn18dbfVx_7tlQ5kUREdSpFaqtybu5v7d3vLGzkeaEGGfaEdGcDn5f28PRoHOMTHIwFoqJHDxUbrkIx7yYKuSfizJkAiChrG3XmNG_7_zI7u&quot;);
+        "
+      ></div> -->
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"
+      ></div>
+    </div>
+    <!-- Footer Component -->
+    <footer
+      class="bg-inverse-surface dark:bg-inverse-surface w-full py-unit-2xl"
+    >
+      <div
+        class="flex flex-col px-margin-desktop space-y-gutter w-full max-w-container-max mx-auto"
+      >
+        <div
+          class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-surface-variant/10 pb-unit-lg"
+        >
+          <div
+            class="font-display-xl text-headline-lg text-surface-container-low mb-unit-md md:mb-0"
+          >
+            Favour Chilotam
+          </div>
+          <div class="flex flex-wrap gap-unit-md">
+            <a
+              class="font-body-md text-body-md text-surface-variant/70 hover:text-surface-bright transition-opacity"
+              href="work.html"
+              >Work</a
+            >
+            <a
+              class="font-body-md text-body-md text-surface-variant/70 hover:text-surface-bright transition-opacity"
+              href="services.html"
+              >Services</a
+            >
+            <a
+              class="font-body-md text-body-md text-surface-variant/70 hover:text-surface-bright transition-opacity"
+              href="about.html"
+              >About</a
+            >
+            <a
+              class="font-body-md text-body-md text-surface-bright underline transition-opacity"
+              href="contact.html"
+              >Contact</a
+            >
+          </div>
+        </div>
+        <div
+          class="flex flex-col md:flex-row justify-between items-center text-surface-variant/50 font-label-md text-label-md"
+        >
+          <p>© 2024 Favour Chilotam. All rights reserved.</p>
+          <div class="flex space-x-unit-md mt-unit-sm md:mt-0">
+            <a class="hover:text-surface-bright transition-opacity" href="#"
+              >Privacy</a
+            >
+            <a class="hover:text-surface-bright transition-opacity" href="#"
+              >Terms</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Simple micro-interaction for form labels
+      const inputs = document.querySelectorAll("input, textarea, select");
+      inputs.forEach((input) => {
+        input.addEventListener("focus", () => {
+          const label = input.previousElementSibling;
+          if (label) label.style.color = "#b22b01";
+        });
+        input.addEventListener("blur", () => {
+          const label = input.previousElementSibling;
+          if (label) label.style.color = "";
+        });
+      });
+
+      // Navigation scroll behavior
+      let lastScroll = 0;
+      const nav = document.querySelector("nav");
+      window.addEventListener("scroll", () => {
+        const currentScroll = window.pageYOffset;
+        if (currentScroll > lastScroll && currentScroll > 100) {
+          nav.style.transform = "translateY(-100%)";
+        } else {
+          nav.style.transform = "translateY(0)";
+        }
+        lastScroll = currentScroll;
+      });
+    </script>
+    <script>
+      const navToggle = document.getElementById("nav-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+      if (navToggle && mobileMenu) {
+        navToggle.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+          mobileMenu.classList.toggle("flex");
+        });
+      }
+
+      const contactForm = document.getElementById("contact-form");
+      const formSuccess = document.getElementById("form-success");
+      if (contactForm && formSuccess) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          formSuccess.classList.remove("hidden");
+          contactForm.reset();
+        });
+      }
+    </script>
+  </body>
+</html>

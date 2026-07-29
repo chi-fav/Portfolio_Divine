@@ -1,0 +1,800 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Favour Chilotam | Brand Identity Designer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Space+Grotesk:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed"
+  >
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-on-surface/10"
+    >
+      <div
+        class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-sm w-full max-w-container-max mx-auto"
+      >
+        <a
+          class="font-display-lg text-headline-md tracking-tight text-on-background cursor-pointer active:scale-95 transition-all"
+          href="index.html"
+          >Favour Chilotam</a
+        >
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center gap-8">
+          <a
+            class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300"
+            href="work.html"
+            >Work</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300"
+            href="services.html"
+            >Services</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300"
+            href="about.html"
+            >About</a
+          >
+          <a
+            class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300"
+            href="contact.html"
+            >Contact</a
+          >
+          <a
+            class="ml-4 bg-primary text-on-primary px-6 py-2 rounded-DEFAULT font-label-md hover:bg-primary-container transition-all active:scale-95 inline-block"
+            href="contact.html"
+            >Let's Work Together</a
+          >
+        </div>
+        <!-- Mobile Menu Trigger -->
+        <button id="nav-toggle" class="md:hidden p-2 text-on-surface">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden flex-col px-margin-mobile py-unit-md gap-2 bg-surface border-b border-on-surface/10"
+      >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-2"
+          href="work.html"
+          >Work</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-2"
+          href="services.html"
+          >Services</a
+        >
+        <a
+          class="font-label-md text-label-md text-primary hover:text-primary transition-colors py-2"
+          href="about.html"
+          >About</a
+        >
+        <a
+          class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-2"
+          href="contact.html"
+          >Contact</a
+        >
+        <a
+          class="mt-2 bg-primary text-on-primary text-center px-6 py-2 rounded-DEFAULT font-label-md hover:bg-primary-container transition-all"
+          href="contact.html"
+          >Let's Work Together</a
+        >
+      </div>
+    </nav>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="min-h-screen flex items-center pt-unit-2xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+      >
+        <div
+          class="grid grid-cols-1 lg:grid-cols-2 gap-unit-xl items-center w-full"
+        >
+          <div class="space-y-unit-lg">
+            <h1
+              class="font-display-lg text-headline-lg-mobile md:text-display-xl leading-tight text-on-background"
+            >
+              Designing Brands That People Remember
+            </h1>
+            <p
+              class="font-body-lg text-body-lg text-on-surface-variant max-w-xl"
+            >
+              I help ambitious businesses create visual identities that feel
+              refined, memorable, and built with purpose. Through thoughtful
+              design and editorial precision, I create work that looks
+              beautiful, communicates clearly, and leaves a lasting impression.
+            </p>
+            <div class="flex flex-wrap gap-unit-md pt-unit-md">
+              <a
+                class="bg-primary text-on-primary px-8 py-4 rounded-DEFAULT font-label-md text-label-md luxury-shadow hover:brightness-110 transition-all active:scale-95 inline-block"
+                href="work.html"
+                >View Portfolio</a
+              >
+              <a
+                class="border border-primary text-primary px-8 py-4 rounded-DEFAULT font-label-md text-label-md hover:bg-primary/5 transition-all active:scale-95 inline-block"
+                href="contact.html"
+                >Hire Me</a
+              >
+            </div>
+          </div>
+          <div
+            class="relative w-full aspect-square md:aspect-auto md:h-[600px] bg-surface-container-low rounded-xl overflow-hidden ghost-border"
+          >
+            <img
+              class="w-full h-full object-cover"
+              data-alt="A premium luxury branding mockup featuring minimalist stationery, a sleek corporate logo, and tactile business cards on a clean cream-colored surface. The lighting is soft and high-key, casting gentle editorial shadows that emphasize the high-quality paper texture and elegant typography. The color palette consists of deep crimson accents on a field of warm tan and crisp white, reflecting a sophisticated and authoritative brand identity."
+              src="complimentary card.png"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- Trust Section -->
+      <section class="py-unit-xl bg-surface-container overflow-hidden">
+        <div
+          class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto space-y-unit-lg"
+        >
+          <p
+            class="text-center font-label-md text-label-md uppercase tracking-widest text-on-surface-variant/60"
+          >
+            Trusted by Global Innovators
+          </p>
+          <!-- <div class="relative flex overflow-x-hidden">
+            <div
+              class="flex animate-scroll whitespace-nowrap gap-unit-2xl items-center"
+            >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >LUMINA</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >VERTEX</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >AETHER</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >KINETIC</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >MODERNIST</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >LUMINA</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >VERTEX</span
+              >
+              <span
+                class="text-headline-md font-display-lg opacity-30 px-unit-lg"
+                >AETHER</span
+              >
+            </div>
+          </div> -->
+          <div
+            class="grid grid-cols-2 md:grid-cols-4 gap-unit-lg pt-unit-xl border-t border-on-surface/5"
+          >
+            <div class="text-center">
+              <h3 class="font-display-lg text-headline-lg text-primary">25+</h3>
+              <p class="font-body-md text-on-surface-variant">
+                Successful Projects
+              </p>
+            </div>
+            <div class="text-center">
+              <h3 class="font-display-lg text-headline-lg text-primary">5+</h3>
+              <p class="font-body-md text-on-surface-variant">
+                Years Experience
+              </p>
+            </div>
+            <div class="text-center">
+              <h3 class="font-display-lg text-headline-lg text-primary">10+</h3>
+              <p class="font-body-md text-on-surface-variant">Global Clients</p>
+            </div>
+            <div class="text-center">
+              <h3 class="font-display-lg text-headline-lg text-primary">∞</h3>
+              <p class="font-body-md text-on-surface-variant">Creativity</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Preview -->
+      <section
+        class="py-unit-2xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+        id="about"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-xl">
+          <div class="lg:col-span-5">
+            <div
+              class="aspect-[4/5] bg-surface-container-highest rounded-lg overflow-hidden ghost-border"
+            >
+              <img
+                class="w-full h-full object-cover"
+                data-alt="A professional portrait of a confident creative designer in a minimalist studio setting. The lighting is dramatic yet soft, creating deep contrast and high-end editorial vibes. The designer is dressed in neutral, architectural fashion, standing against a clean cream-colored background. The image evokes a sense of authority, craftsmanship, and sophisticated vision, perfectly aligned with a luxury brand identity specialist's persona."
+                src="picture.png"
+              />
+            </div>
+          </div>
+          <div
+            class="lg:col-span-7 flex flex-col justify-center space-y-unit-lg"
+          >
+            <h2 class="font-display-lg text-headline-lg text-on-background">
+              Visionary Craft, Strategic Roots.
+            </h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              I’m Favour Chilotam, a Brand Identity Designer who believes that
+              great design is where creativity meets purpose. I combine
+              thoughtful ideas with strategic thinking to create visual
+              identities that not only look good but also help brands
+              communicate, connect, and make a lasting impression.
+            </p>
+            <div class="space-y-unit-md">
+              <p
+                class="font-label-md text-label-md uppercase text-on-surface-variant/80"
+              >
+                Software Expertise
+              </p>
+              <div class="flex flex-wrap gap-unit-md">
+                <div
+                  class="flex items-center gap-2 px-4 py-2 bg-secondary-container rounded-full border border-on-surface/5"
+                >
+                  <span
+                    class="material-symbols-outlined text-primary"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >architecture</span
+                  >
+                  <span class="font-label-md text-label-md">Corel Draw</span>
+                </div>
+
+                <div
+                  class="flex items-center gap-2 px-4 py-2 bg-secondary-container rounded-full border border-on-surface/5"
+                >
+                  <span
+                    class="material-symbols-outlined text-primary"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >draw</span
+                  >
+                  <span class="font-label-md text-label-md"
+                    >Adobe Photoshop</span
+                  >
+                </div>
+
+                <div
+                  class="flex items-center gap-2 px-4 py-2 bg-secondary-container rounded-full border border-on-surface/5"
+                >
+                  <span
+                    class="material-symbols-outlined text-primary"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >palette</span
+                  >
+                  <span class="font-label-md text-label-md">Canva</span>
+                </div>
+              </div>
+            </div>
+            <div class="pt-unit-md">
+              <a
+                class="group flex items-center gap-2 font-label-md text-label-md text-primary underline decoration-2 underline-offset-8 hover:text-on-surface transition-all"
+                href="about.html"
+              >
+                View full bio &amp; resume
+                <span
+                  class="material-symbols-outlined group-hover:translate-x-1 transition-transform"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Featured Work -->
+      <section class="py-unit-2xl bg-surface-container-low" id="work">
+        <div
+          class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto space-y-unit-xl"
+        >
+          <div class="flex justify-between items-end">
+            <div class="space-y-unit-xs">
+              <p
+                class="font-label-md text-label-md text-primary uppercase tracking-widest"
+              >
+                Portfolio
+              </p>
+              <h2 class="font-display-lg text-headline-lg">
+                Selected Projects
+              </h2>
+            </div>
+            <a
+              class="hidden md:block font-label-md text-label-md hover:text-primary transition-colors"
+              href="work.html"
+              >View More Selected Work (34+)</a
+            >
+          </div>
+          <div class="masonry-grid gap-gutter">
+            <!-- Project 1 -->
+
+            <div class="group cursor-pointer">
+              <div
+                class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+              >
+                <div class="overflow-hidden aspect-[4/5] bg-stone-100">
+                  <img
+                    src="DAVID HENRY COM CARD.png"
+                    alt="David Henry Brand Identity"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  />
+                </div>
+
+                <div class="p-unit-md space-y-unit-xs">
+                  <span
+                    class="text-caption font-label-md uppercase text-on-surface-variant/60"
+                  >
+                    Brand Identity | Print Design | Social Media Design
+                  </span>
+
+                  <h3 class="font-headline-md text-[20px]">
+                    Aura Architectural Studio
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="group cursor-pointer">
+              <div
+                class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+              >
+                <div class="overflow-hidden aspect-[4/5] bg-stone-100">
+                  <img
+                    src="AXEL ARIGATO.png"
+                    alt="Axel Arigato Campaign"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  />
+                </div>
+
+                <div class="p-unit-md space-y-unit-xs">
+                  <span
+                    class="text-caption font-label-md uppercase text-on-surface-variant/60"
+                  >
+                    Brand Identity | Print Design | Social Media Design
+                  </span>
+
+                  <h3 class="font-headline-md text-[20px]">Axel Arigato</h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="group cursor-pointer">
+              <div
+                class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+              >
+                <div class="overflow-hidden aspect-[4/5] bg-stone-100">
+                  <img
+                    src="INNOCENT NEBECHI & CO. LOGO6.png"
+                    alt="INNOCENT NEBECHI & CO. LOGO"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  />
+                </div>
+
+                <div class="p-unit-md space-y-unit-xs">
+                  <span
+                    class="text-caption font-label-md uppercase text-on-surface-variant/60"
+                  >
+                    Brand Identity | Social Media Design
+                  </span>
+
+                  <h3 class="font-headline-md text-[20px]">
+                    Innocent Nebechi & Co. Law Firm
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="group cursor-pointer">
+              <div
+                class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+              >
+                <div class="overflow-hidden aspect-[4/5] bg-stone-100">
+                  <img
+                    src="One on one with father of forex education WEALTH HUB.png"
+                    alt="Forex Education Event"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  />
+                </div>
+
+                <div class="p-unit-md space-y-unit-xs">
+                  <span
+                    class="text-caption font-label-md uppercase text-on-surface-variant/60"
+                  >
+                    Event Branding | Print Design | Social Media Design
+                  </span>
+
+                  <h3 class="font-headline-md text-[20px]">
+                    The Wealth Hub Forex Education
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="group cursor-pointer">
+              <div
+                class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+              >
+                <div class="overflow-hidden aspect-[4/5] bg-stone-100">
+                  <img
+                    src="Mrs Suokoro Douglas 50th birthday.png"
+                    alt="50th Birthday Invitation"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  />
+                </div>
+
+                <div class="p-unit-md space-y-unit-xs">
+                  <span
+                    class="text-caption font-label-md uppercase text-on-surface-variant/60"
+                  >
+                    Event Branding | Print Design | Social Media Design
+                  </span>
+
+                  <h3 class="font-headline-md text-[20px]">
+                    Golden Jubilee Mrs Suokoro
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="group cursor-pointer">
+              <div
+                class="bg-white rounded-2xl overflow-hidden shadow-sm border border-stone-200/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
+              >
+                <div class="overflow-hidden aspect-[4/5] bg-stone-100">
+                  <img
+                    src="body wash potraite.png"
+                    alt="Body Wash Campaign"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                  />
+                </div>
+
+                <div class="p-unit-md space-y-unit-xs">
+                  <span
+                    class="text-caption font-label-md uppercase text-on-surface-variant/60"
+                  >
+                    Brand Identity | Print Design | Social Media Design
+                  </span>
+
+                  <h3 class="font-headline-md text-[20px]">Aura Body Wash</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process Section -->
+      <section
+        class="py-unit-2xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden"
+      >
+        <div class="text-center space-y-unit-sm mb-unit-xl">
+          <p
+            class="font-label-md text-label-md text-primary uppercase tracking-widest"
+          >
+            Strategy
+          </p>
+          <h2 class="font-display-lg text-headline-lg">
+            The Blueprint for Brilliance
+          </h2>
+        </div>
+        <div class="relative">
+          <!-- Animated Line (Desktop only) -->
+          <div
+            class="hidden lg:block absolute top-12 left-0 w-full h-px bg-on-surface/10 z-0"
+          >
+            <div class="process-line w-full"></div>
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-unit-lg relative z-10"
+          >
+            <!-- Step 1 -->
+            <div class="space-y-unit-md bg-surface p-unit-md">
+              <div
+                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-display-lg text-headline-md luxury-shadow"
+              >
+                1
+              </div>
+              <h4 class="font-headline-md text-headline-md">Discovery</h4>
+              <p class="text-on-surface-variant text-body-md">
+                Deep diving into your brand's DNA, market position, and core
+                values to uncover the unique spark that sets you apart.
+              </p>
+            </div>
+            <!-- Step 2 -->
+            <div class="space-y-unit-md bg-surface p-unit-md">
+              <div
+                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-display-lg text-headline-md luxury-shadow"
+              >
+                2
+              </div>
+              <h4 class="font-headline-md text-headline-md">Strategy</h4>
+              <p class="text-on-surface-variant text-body-md">
+                Creating a conceptual framework that aligns visual aesthetics
+                with business objectives for long-term impact.
+              </p>
+            </div>
+            <!-- Step 3 -->
+            <div class="space-y-unit-md bg-surface p-unit-md">
+              <div
+                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-display-lg text-headline-md luxury-shadow"
+              >
+                3
+              </div>
+              <h4 class="font-headline-md text-headline-md">Design</h4>
+              <p class="text-on-surface-variant text-body-md">
+                Iterative refinement of logos, typography, and color systems
+                until we reach a state of editorial perfection.
+              </p>
+            </div>
+            <!-- Step 4 -->
+            <div class="space-y-unit-md bg-surface p-unit-md">
+              <div
+                class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-display-lg text-headline-md luxury-shadow"
+              >
+                4
+              </div>
+              <h4 class="font-headline-md text-headline-md">Delivery</h4>
+              <p class="text-on-surface-variant text-body-md">
+                Launching your brand into the world with comprehensive
+                guidelines and assets ready for every touchpoint.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Testimonials -->
+      <!-- <section class="py-unit-2xl bg-inverse-surface text-on-primary-container">
+        <div
+          class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-unit-xl items-center">
+            <div class="space-y-unit-lg">
+              <div class="flex text-primary-fixed">
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >star</span
+                >
+              </div>
+              <blockquote
+                class="font-display-lg text-headline-lg italic leading-tight text-surface-bright"
+              >
+                "Favour didn't just design a logo; he crafted a visual language
+                that spoke directly to our luxury clientele. The result was a
+                40% increase in brand recognition within six months."
+              </blockquote>
+              <div class="flex items-center gap-unit-md">
+                <div
+                  class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary-fixed"
+                >
+                  <img
+                    class="w-full h-full object-cover"
+                    data-alt="A professional and elegant headshot of a female entrepreneur in her 30s, looking directly at the camera with a confident smile. She is in a brightly lit, modern office environment. The style is high-end corporate lifestyle with a focus on warm tones and natural lighting. The image should feel authentic and prestigious."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2OUwtprxktJkypO9qzMI7Tdc1HPCl2S4-Rk6bx5lOEZ7vpFu8BRgKSClxSJcK4qhW2vlO3WlEOehHTZje8tCDtoXKviV6QfmegcMQ3ndTVN7KwDJjwzaYUpr23JL_pUIxgcic38hKpJBwRzghVgIgcD9FWZhJvlK0f_7pMs9UbIgpE6umy4_TuQjUre0b0HXQwphJXjV23ZT5wd9OSs-hesoZjhjdSYLDhxalrpoX_TY3Ell5-IuwIkqN3UlZqP5rVEosogBkX9ab"
+                  />
+                </div>
+                <div>
+                  <p
+                    class="font-headline-md text-headline-md text-surface-bright"
+                  >
+                    Elena Ross
+                  </p>
+                  <p
+                    class="font-label-md text-label-md text-surface-variant/70"
+                  >
+                    CEO, Lumina Interiors
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="relative hidden lg:block">
+              <div
+                class="absolute -top-12 -left-12 w-full h-full border border-primary-fixed/20 rounded-lg"
+              ></div>
+              <div
+                class="relative bg-surface-container-low/10 p-unit-xl rounded-lg backdrop-blur-sm border border-white/5"
+              >
+                <div class="space-y-unit-md">
+                  <p class="text-body-lg text-surface-variant italic">
+                    "An absolute master of minimalism. Every pixel has a
+                    purpose. We've worked together on three separate ventures,
+                    and I wouldn't trust anyone else with my brand's identity."
+                  </p>
+                  <p class="font-label-md text-label-md text-primary-fixed">
+                    — Marcus Thorne, Founder of Vertex
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <!-- Final CTA -->
+      <section
+        class="py-unit-2xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center space-y-unit-lg"
+        id="contact"
+      >
+        <h2
+          class="font-display-xl text-headline-lg-mobile md:text-display-xl text-on-background"
+        >
+          Let's Connect and Explore Opportunities
+        </h2>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+        >
+          I'm always open to opportunities where I can bring strong design
+          thinking, creativity, and attention to detail to a team. Let's create
+          meaningful work that makes an impact and leaves a lasting impression.
+        </p>
+        <div
+          class="pt-unit-md flex flex-col sm:flex-row justify-center items-center gap-unit-md"
+        >
+          <!-- <a
+            class="w-full sm:w-auto bg-primary text-on-primary px-12 py-5 rounded-DEFAULT font-label-md text-label-md luxury-shadow hover:brightness-110 transition-all inline-block text-center"
+            href="contact.html"
+            >Start a Project</a
+          > -->
+          <a
+            class="w-full sm:w-auto border border-on-surface text-on-surface px-12 py-5 rounded-DEFAULT font-label-md text-label-md hover:bg-on-surface/5 transition-all inline-block text-center"
+            href="contact.html"
+            >Schedule a Call</a
+          >
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-inverse-surface dark:bg-inverse-surface w-full py-unit-2xl"
+    >
+      <div
+        class="flex flex-col px-margin-mobile md:px-margin-desktop space-y-gutter w-full max-w-container-max mx-auto"
+      >
+        <div
+          class="flex flex-col md:flex-row justify-between items-start md:items-end gap-unit-lg"
+        >
+          <div class="space-y-unit-sm">
+            <div
+              class="font-display-xl text-headline-lg text-surface-container-low"
+            >
+              Favour Chilotam
+            </div>
+            <p class="text-surface-variant/70 font-body-md max-w-xs">
+              Building unforgettable brands through editorial precision and
+              strategic vision.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-unit-lg">
+            <a
+              class="text-surface-variant/70 font-body-md hover:text-surface-bright transition-opacity"
+              href="work.html"
+              >Work</a
+            >
+            <a
+              class="text-surface-variant/70 font-body-md hover:text-surface-bright transition-opacity"
+              href="services.html"
+              >Services</a
+            >
+            <a
+              class="text-surface-variant/70 font-body-md hover:text-surface-bright transition-opacity"
+              href="about.html"
+              >About</a
+            >
+            <a
+              class="text-surface-variant/70 font-body-md hover:text-surface-bright transition-opacity"
+              href="contact.html"
+              >Contact</a
+            >
+          </div>
+        </div>
+        <div
+          class="pt-unit-xl border-t border-surface-variant/10 flex flex-col md:flex-row justify-between items-center gap-unit-md"
+        >
+          <p class="text-surface-variant/70 text-body-md">
+            © 2024 Favour Chilotam. All rights reserved.
+          </p>
+          <div class="flex gap-unit-md">
+            <a
+              class="text-surface-variant/70 hover:text-surface-bright transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined">public</span></a
+            >
+            <a
+              class="text-surface-variant/70 hover:text-surface-bright transition-colors"
+              href="#"
+              ><span class="material-symbols-outlined">alternate_email</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Simple scroll reveal interaction for the process line
+      const observerOptions = {
+        threshold: 0.5,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const line = entry.target.querySelector(".process-line");
+            if (line) {
+              line.style.transform = "scaleX(1)";
+            }
+          }
+        });
+      }, observerOptions);
+
+      const processSection =
+        document.querySelector("#contact").previousElementSibling; // Selecting the process section
+      if (processSection) observer.observe(processSection);
+
+      // Header transparency shift
+      window.addEventListener("scroll", () => {
+        const nav = document.querySelector("nav");
+        if (window.scrollY > 50) {
+          nav.classList.add("luxury-shadow");
+        } else {
+          nav.classList.remove("luxury-shadow");
+        }
+      });
+    </script>
+    <script>
+      const navToggle = document.getElementById("nav-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+      if (navToggle && mobileMenu) {
+        navToggle.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+          mobileMenu.classList.toggle("flex");
+        });
+      }
+    </script>
+  </body>
+</html>
